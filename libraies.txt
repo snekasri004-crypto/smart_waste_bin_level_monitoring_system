@@ -1,0 +1,5 @@
+Arduino Libraries Required:
+- Wire.h (built-in)
+- LiquidCrystal_I2C
+- ESP32Servo
+- IRremote
